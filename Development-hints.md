@@ -2,7 +2,8 @@
 
 ## buttons that change color
 
-### Define the button in ui.R
+### ui.R
+Define the button in ui.R
 
 ```
 fluidRow(
@@ -14,6 +15,7 @@ fluidRow(
       )
 ```
 
+### reactives.R
 in reactives.R, i.e. the reactive store the parameters used in the .schnappsEnv
 
 ```
@@ -24,6 +26,7 @@ in reactives.R, i.e. the reactive store the parameters used in the .schnappsEnv
 
 ```
 
+### outputs.R
 in outputs.R create an observer that reacts to the input button and parameters and stores the current values
 
 ```
