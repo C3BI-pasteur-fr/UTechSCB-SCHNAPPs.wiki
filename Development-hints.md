@@ -18,6 +18,7 @@ fluidRow(
 ### reactives.R
 in reactives.R, i.e. the reactive store the parameters used in the .schnappsEnv
 it has to be placed after checking that the results are good.
+the already used parameters are stored in the .schnappsEnv in a variable that starts with "calculated_" and ends with the variable name as used in input.
 
 ```
   .schnappsEnv$calculated_gQC_tsneDim = gQC_tsneDim
