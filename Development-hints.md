@@ -45,4 +45,17 @@ observe({
 })
 
 ```
+#### Special: adding to normalization functions
+The normalization is update based on the radio button, but if additional parameters are available for a given normalization this has to be handled in the different contributions.
 
+##### parameters.R
+This file contains as well the GUI elements so we need to work here instead of the ui.R file.
+There is no button to change.
+In the reactive the inputs have to be isolated. 
+
+##### outputs.R
+observers go into output.R
+
+```
+
+```
